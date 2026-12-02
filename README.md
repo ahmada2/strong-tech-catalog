@@ -1,0 +1,1 @@
+# strong-tech-catalog
