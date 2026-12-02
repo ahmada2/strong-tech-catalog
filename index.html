@@ -1,0 +1,13 @@
+<!doctype html><html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Browse the Strong Technology Store product catalog in Turkish or English.">
+<title>Strong Technology Store | Catalog</title><link rel="stylesheet" href="style.css">
+<script defer src="catalog-data.js"></script><script defer src="viewer.js"></script>
+</head><body>
+<header><strong>STRONG <span>TECHNOLOGY STORE</span></strong><div class="languages" aria-label="Language"><button id="tr" type="button">Türkçe</button><button id="en" type="button">English</button></div></header>
+<main><nav aria-label="Catalog navigation">
+<button id="contents" type="button"></button><button id="prev" type="button"></button>
+<form id="jump"><label for="number" id="pageLabel"></label><input id="number" type="number" min="1" max="53" inputmode="numeric" required><span>/ 53</span><button id="go" type="submit"></button></form>
+<button id="next" type="button"></button>
+</nav><div id="stage" class="stage"></div><p id="status" role="status" aria-live="polite"></p><noscript>JavaScript is required to browse the catalog.</noscript></main>
+</body></html>
